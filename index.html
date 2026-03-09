@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Snake</h1>
+
+    <section class="hud" aria-label="Game info">
+      <p class="score">Score: <span id="score">0</span></p>
+      <button id="startButton" type="button">Start Game</button>
+    </section>
+
+    <section class="board-wrap" aria-label="Snake game board">
+      <canvas id="gameCanvas" width="400" height="400" aria-label="Snake board"></canvas>
+      <div id="overlay" class="overlay" role="status" aria-live="polite">
+        <p id="overlayText">Press Start to play</p>
+      </div>
+    </section>
+
+    <p class="help">Use <strong>Arrow keys</strong> or <strong>WASD</strong> to move.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
